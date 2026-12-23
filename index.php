@@ -1,40 +1,41 @@
 <?
-require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+require($_SERVER["DOCUMENT_ROOT"] . "/bitrix/header.php");
 ?>
 <?php
-	require_once('includes/slider.php');
+//require_once('includes/slider.php');
 ?>
 
 <!-- <div class="theme-page">
 	<div class="clearfix"> -->
 
-	<section>
-		<div class="row! container margin-top-90">
-			<div class="row!">
-				<h2 class="box-header">Наши услуги</h2>
-				<p class="description align-center pb-2">Предоставление лучших услуг для наших клиентов</p>
-				<?require_once('includes/service.php');?>
-				
-						<!-- <li class="column column-1-3">
+<section>
+	<div class="row! container margin-top-90">
+		<div class="row!">
+			<h2 class="box-header">Наши услуги</h2>
+			<p class="description align-center pb-2">Предоставление лучших услуг для наших клиентов</p>
+			<? require_once('includes/service.php'); ?>
+
+			<!-- <li class="column column-1-3">
 							<a href="?page=service_green_spaces_maintenance" title="Green Spaces Maintenance">
 								<span class="service-icon features-flower"></span>
 							</a>
 							<h4><a href="?page=service_green_spaces_maintenance" title="Green Spaces Maintenance">GREEN SPACES MAINTENANCE</a></h4>
 							<p>The right maintenance methods will make keeping your garden beautiful.</p>
 							<div class="align-center margin-top-42 padding-bottom-16">
-								<a class="more" href="#<?//?page=service_green_spaces_maintenance?>" title="Читать подробнее...">Читать подробнее...</a>
+								<a class="more" href="#<? //?page=service_green_spaces_maintenance
+														?>" title="Читать подробнее...">Читать подробнее...</a>
 							</div>
 						</li> -->
-			</div>
 		</div>
-	</section>
+	</div>
+</section>
 
-	<?/*<div class="row full-width bg-gray flex-box page-margin-top-section">
+<?/*<div class="row full-width bg-gray flex-box page-margin-top-section">
 		
 	</div>
-	*/?>
+	*/ ?>
 
-	<?/*?>
+<?/*?>
 	<div class="row full-width bg-gray flex-box page-margin-top-section">
 		<div class="column column-1-2 background-1">
 			<a class="flex-hide" href="?page=project_garden_maintenance" title="Garden Maintenance">
@@ -76,79 +77,81 @@ require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 			</div>
 		</div>
 	</div>
-	<?*/?>
+	<?*/ ?>
 
-	<section class="bg-gray flex-box!  page-margin-top-section">
-			<div class="container padding-top-70 padding-bottom-100">
-				<div class="row justify-content-center">
-				<div class="column column-1-2! col-12 col-md-10">
-					<h2 class="box-header">О нашей компании</h2>
-					<p class="description align-center">Мы - многофункциональная компания, которая обеспечивает работоспособность<br> инженерной инфраструктуры зданий различного назначения.<br>
+<section class="bg-gray flex-box!  page-margin-top-section">
+	<div class="container padding-top-70 padding-bottom-100">
+		<div class="row justify-content-center">
+			<div class="column column-1-2! col-12 col-md-10">
+				<h2 class="box-header">О нашей компании</h2>
+				<p class="description align-center">Мы - многофункциональная компания, которая обеспечивает работоспособность<br> инженерной инфраструктуры зданий различного назначения.<br>
 					Наша цель - создание комфортных условий для жильцов и посетителей, предоставляя широкий спектр жилищно-коммунальных услуг: от холодного и горячего водоснабжения до утилизации мусора. Мы заботимся о вашем комфорте и безопасности!</p>
-					<p class="align-center padding-0 margin-top-27 padding-left-right-35"></p>
-					<div class="align-center page-margin-top padding-bottom-16">
-						<a class="more" href="/about/" title="Читать подробнее...">Читать подробнее...</a>
-					</div>
+				<p class="align-center padding-0 margin-top-27 padding-left-right-35"></p>
+				<div class="align-center page-margin-top padding-bottom-16">
+					<a class="more" href="/about/" title="Читать подробнее...">Читать подробнее...</a>
 				</div>
-				<!-- <div class="column column-1-4! col-12 col-md-3">
-					<a href="<?=SITE_TEMPLATE_PATH?>/images/samples/480x693/placeholder.jpg" class="prettyPhoto cm-preload" title="Gutter Cleaning">
-						<img src='<?=SITE_TEMPLATE_PATH?>/images/samples/480x693/placeholder.jpg' alt='img'>
+			</div>
+			<!-- <div class="column column-1-4! col-12 col-md-3">
+					<a href="<?= SITE_TEMPLATE_PATH ?>/images/samples/480x693/placeholder.jpg" class="prettyPhoto cm-preload" title="Gutter Cleaning">
+						<img src='<?= SITE_TEMPLATE_PATH ?>/images/samples/480x693/placeholder.jpg' alt='img'>
 					</a>
 				</div> -->
-				<!-- <div class="column column-1-4! col-12 col-md-3">
+			<!-- <div class="column column-1-4! col-12 col-md-3">
 					<div class="row">
-						<a href="<?=SITE_TEMPLATE_PATH?>/images/samples/480x320/placeholder.jpg" class="prettyPhoto cm-preload" title="House Cleaning">
-							<img src='<?=SITE_TEMPLATE_PATH?>/images/samples/480x320/placeholder.jpg' alt='img'>
+						<a href="<?= SITE_TEMPLATE_PATH ?>/images/samples/480x320/placeholder.jpg" class="prettyPhoto cm-preload" title="House Cleaning">
+							<img src='<?= SITE_TEMPLATE_PATH ?>/images/samples/480x320/placeholder.jpg' alt='img'>
 						</a>
 					</div>
 					<div class="row margin-top-30">
-						<a href="<?=SITE_TEMPLATE_PATH?>/images/samples/480x320/placeholder.jpg" class="prettyPhoto cm-preload" title="After Renovation Cleaning">
-							<img src='<?=SITE_TEMPLATE_PATH?>/images/samples/480x320/placeholder.jpg' alt='img'>
+						<a href="<?= SITE_TEMPLATE_PATH ?>/images/samples/480x320/placeholder.jpg" class="prettyPhoto cm-preload" title="After Renovation Cleaning">
+							<img src='<?= SITE_TEMPLATE_PATH ?>/images/samples/480x320/placeholder.jpg' alt='img'>
 						</a>
 					</div>
 				</div> -->
+		</div>
+	</div>
+</section>
+
+<section class="row! full-width container-fluid padding-top-60 padding-bottom-60 align-center">
+	<h3>
+		<div class="button-label padding-bottom-16" style="clear:both;">Нужна консультация? Перезвоните мне</div>
+	</h3>
+	<div class="clearfix d-grid d-sm-block gap-2">
+		<a class="more d-inline-block margin-top-15 " href="#" title="Purchase now">Диспетчер</a>
+		<a class="more d-inline-block ms-sm-2" href="#" title="Purchase now">Приемная</a>
+	</div>
+
+
+	<h2 class="box-header padding-top-60">Новости</h2>
+	<div class="row! container padding-top-30">
+		<div class="row">
+			<div class="column! column-3-4! col-12 col-md-8">
+				<div class="d-none d-md-block">
+					<? require_once('includes/news_main.php'); ?>
 				</div>
-			</div>
-	</section>
 
-	<section class="row! full-width container-fluid padding-top-60 padding-bottom-60 align-center">
-			<h3><div class="button-label padding-bottom-16" style="clear:both;">Нужна консультация? Перезвоните мне</div> </h3>
-			<div class="clearfix d-grid d-sm-block gap-2">
-				<a class="more d-inline-block margin-top-15 " href="#" title="Purchase now">Диспетчер</a>
-				<a class="more d-inline-block ms-sm-2" href="#" title="Purchase now">Приемная</a>
 			</div>
-		
 
-			<h2 class="box-header padding-top-60">Новости</h2>
-			<div class="row! container padding-top-30">
-				<div class="row">
-				<div class="column! column-3-4! col-12 col-md-8">
-					<div class="d-none d-md-block">
-					<?require_once('includes/news_main.php');?>
-					</div>
-	
-			</div>
-			
 			<div class="column! column-1-4! col-12 col-md-4 cm-smart-column!">
 				<div class="cm-smart-column-wrapper!" style="position: static!; bottom: auto!; top: auto!; width: auto!;">
-					
-					<?require_once('includes/news_small.php');?>
-					
+
+					<? require_once('includes/news_small.php'); ?>
+
 				</div>
 			</div>
 		</div>
-		</div>
-	</section>
+	</div>
+</section>
 
 
-	<section class="full-width container-fluid! bg-gray flex-box">
-		<div class="container">
-				<div class="row">
-					<div class="col-12 col-md-6 padding-bottom-50">
-						<div class="row! padding-left-right-70 margin-top-70">
-							<h4>Раскрытие информации</h4>
-							<?require_once('includes/open_info.php');?>
-							<?/*<ul class="list margin-top-20">
+<section class="full-width container-fluid! bg-gray flex-box">
+	<div class="container">
+		<div class="row">
+			<div class="col-12 col-md-6 padding-bottom-50">
+				<div class="row! padding-left-right-70 margin-top-70">
+					<h4>Раскрытие информации</h4>
+					<? require_once('includes/open_info.php'); ?>
+					<?/*<ul class="list margin-top-20">
 								<li class="template-tick-1">Водоотведение</li>
 								<li class="template-tick-1">Утилизация ТБО</li>
 								<li class="template-tick-1">Транспортировка газа</li>
@@ -156,25 +159,25 @@ require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 								<li class="template-tick-1">Технологическое присоединение</li>
 								<li class="template-tick-1">Водоснабжение</li>
 							</ul>
-							*/?>
-						</div>
-					</div>
-					<div class="col-12 col-md-6 padding-bottom-100 bg-green">
-						<div class="row! padding-left-right-70 margin-top-70">
-							<h2 class="font-weight-300">Остались вопросы?</h2>
-							<!-- <h2>Please call now: <a href="tel:2507257052">mp-zhehk-3@yandex.ru</a></h2> -->
-							<p class="description margin-top-20">Оставьте заявку. Мы её рассмотрим</p>
-							<div class="page-margin-top padding-bottom-16">
-								<button type="button" class="more btn! btn-primary" data-bs-toggle="modal" data-bs-target="#feedbackModal">
-								Обратная связь
-								</button>
+							*/ ?>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 padding-bottom-100 bg-green">
+				<div class="row! padding-left-right-70 margin-top-70">
+					<h2 class="font-weight-300">Остались вопросы?</h2>
+					<!-- <h2>Please call now: <a href="tel:2507257052">mp-zhehk-3@yandex.ru</a></h2> -->
+					<p class="description margin-top-20">Оставьте заявку. Мы её рассмотрим</p>
+					<div class="page-margin-top padding-bottom-16">
+						<button type="button" class="more btn! btn-primary" data-bs-toggle="modal" data-bs-target="#feedbackModal">
+							Обратная связь
+						</button>
 
-							</div>
-						</div>
 					</div>
 				</div>
 			</div>
-	</section>
+		</div>
+	</div>
+</section>
 <?/*Наши специалисты
 	<section class="full-width container padding-top-90 padding-bottom-100">
 				<div class="row">
@@ -236,37 +239,37 @@ require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 					</div>
 				</div>
 	</section>
-*/?>
+*/ ?>
 
 <section class="full-width container padding-top-90 padding-bottom-100">
 	<div class="row">
 		<h2 class="box-header">Памятки</h2>
-			<div class="carousel-container margin-top-25 clearfix">
-				<?require_once('includes/projects.php');?>
-			</div>
+		<div class="carousel-container margin-top-25 clearfix">
+			<? require_once('includes/projects.php'); ?>
+		</div>
 	</div>
 </section>
 
-<??>
-	<section class="bg-gray full-width padding-top-90 padding-bottom-100">
-		<div class="row! container">
-			<div class="row">
-				<div class="col-12 col-lg-6">
-					<h3>Наши ресурсы</h3>
-					<?require_once('includes/resources.php');?>
-					
-				</div>
-				<div class="col-12 col-lg-6 mt-4 mt-lg-0">
-					<h3>Вакансии</h3>
-					<?/*<h3>Отзывы пользователей</h3>*/?>
-					<div class="row! d-flex testimonials-container type-small margin-top-40">
-						<!-- <div class="cm-carousel-pagination d-none d-md-block"></div> -->
-						<?require_once('includes/job.php');?>
-						
-					</div>
+<? ?>
+<section class="bg-gray full-width padding-top-90 padding-bottom-100">
+	<div class="row! container">
+		<div class="row">
+			<div class="col-12 col-lg-6">
+				<h3>Наши ресурсы</h3>
+				<? require_once('includes/resources.php'); ?>
+
+			</div>
+			<div class="col-12 col-lg-6 mt-4 mt-lg-0">
+				<h3>Вакансии</h3>
+				<?/*<h3>Отзывы пользователей</h3>*/ ?>
+				<div class="row! d-flex testimonials-container type-small margin-top-40">
+					<!-- <div class="cm-carousel-pagination d-none d-md-block"></div> -->
+					<? require_once('includes/job.php'); ?>
+
 				</div>
 			</div>
 		</div>
-	</section>
-<??>
-<?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>
+	</div>
+</section>
+<? ?>
+<? require($_SERVER["DOCUMENT_ROOT"] . "/bitrix/footer.php"); ?>

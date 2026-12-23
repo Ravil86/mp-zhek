@@ -79,7 +79,8 @@ $arSite = $rsSites->Fetch();
         //SITE_TEMPLATE_PATH . '/css/special.css',
         // SITE_TEMPLATE_PATH.'/css/special.min.css',
 
-        '//cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css',
+        SITE_TEMPLATE_PATH . '/lib/bootstrap-icons/bootstrap-icons.min.css',
+        //cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css',
 
         // '//cdnjs.cloudflare.com/ajax/libs/bootstrap-select/2.0.0-beta1/css/bootstrap-select.min.css',
         SITE_TEMPLATE_PATH . '/lib/bootstrap-select/css/bootstrap-select.min.css',
@@ -87,7 +88,9 @@ $arSite = $rsSites->Fetch();
         SITE_TEMPLATE_PATH . '/css/cabinet.css',
 
         //select2
-        '//cdn.jsdelivr.net/npm/select2/dist/css/select2.min.css',
+        SITE_TEMPLATE_PATH . '/lib/select2/css/select2.min.css',
+        SITE_TEMPLATE_PATH . '/lib/select2/select2-bootstrap-5-theme.min.css',
+        //cdn.jsdelivr.net/npm/select2/dist/css/select2.min.css',
         '//cdn.jsdelivr.net/npm/select2-bootstrap-5-theme@1.3.0/dist/select2-bootstrap-5-theme.min.css'
     );
 
@@ -148,8 +151,8 @@ $arSite = $rsSites->Fetch();
         SITE_TEMPLATE_PATH . '/lib/bootstrap-select/js/i18n/defaults-ru_RU.min.js',
 
         //select2
-        // '//cdn.jsdelivr.net/npm/select2/dist/js/select2.full.min.js',
-        '//cdn.jsdelivr.net/npm/select2/dist/js/select2.min.js',
+        SITE_TEMPLATE_PATH . '/lib/select2/js/select2.full.min.js',
+        //cdn.jsdelivr.net/npm/select2/dist/js/select2.min.js',
 
         //clipboard
         SITE_TEMPLATE_PATH . '/js/clipboard.min.js',
